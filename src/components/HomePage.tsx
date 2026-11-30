@@ -130,14 +130,6 @@ export function HomePage({ onNavigate }: HomePageProps) {
       <section aria-labelledby="home-hero-heading" className="pt-2 sm:pt-4">
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-stretch">
           <div className="lg:col-span-7 flex flex-col justify-center space-y-5 py-2">
-            <p className="text-sm font-medium text-[#475569] dark:text-slate-400">
-              <span>United Kingdom</span>
-              <span aria-hidden="true" className="mx-2">·</span>
-              <span>Independent Resource</span>
-              <span aria-hidden="true" className="mx-2">·</span>
-              <span>Last verified {SITE_META.lastVerified}</span>
-            </p>
-
             <h1
               id="home-hero-heading"
               className="font-display text-4xl sm:text-5xl lg:text-[3.25rem] font-semibold leading-[1.12] tracking-tight text-[#1E3A4C] dark:text-slate-50"

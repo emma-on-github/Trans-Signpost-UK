@@ -1,5 +1,5 @@
-import { ArrowRight, CheckCircle2, ExternalLink } from 'lucide-react';
-import { ABOUT_CONTENT, PageId, SITE_META, START_HERE_CARDS } from '../data/guidanceData';
+import { ArrowRight } from 'lucide-react';
+import { ABOUT_CONTENT, PageId, START_HERE_CARDS } from '../data/guidanceData';
 
 interface AboutPageProps {
   onNavigate: (page: PageId) => void;
@@ -23,26 +23,6 @@ export function AboutPage({ onNavigate }: AboutPageProps) {
           <span aria-hidden="true" className="mx-2">/</span>
           <span className="font-medium text-[#1E3A4C] dark:text-slate-200">About</span>
         </nav>
-
-        <div className="flex flex-wrap items-center gap-3">
-          <div className="inline-flex items-center gap-2 rounded border border-[#2A6F68]/30 dark:border-teal-400/30 bg-[#F0F7F4] dark:bg-teal-950/60 px-3 py-1.5 text-xs font-semibold text-[#1E3A4C] dark:text-teal-200">
-            <CheckCircle2 className="h-4 w-4 text-[#2A6F68] dark:text-teal-300 shrink-0" aria-hidden="true" />
-            <span>Last verified: {SITE_META.lastVerified}</span>
-          </div>
-          <span className="text-sm text-[#475569] dark:text-slate-400">
-            Maintained independently by{' '}
-            <a
-              href="https://www.linkedin.com/in/emmahicks01"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1 font-semibold text-[#2A6F68] dark:text-teal-300 underline underline-offset-4 hover:text-[#1F554F] dark:hover:text-teal-200"
-            >
-              <span>{SITE_META.maintainer}</span>
-              <ExternalLink className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-              <span className="sr-only">(opens LinkedIn profile in a new tab)</span>
-            </a>
-          </span>
-        </div>
 
         <h1 className="font-display text-4xl sm:text-[2.75rem] font-semibold leading-tight text-[#1E3A4C] dark:text-slate-50">
           {ABOUT_CONTENT.title}

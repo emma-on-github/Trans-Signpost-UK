@@ -192,24 +192,18 @@ export function GuidanceSectionPage({ sectionId, onNavigate }: GuidanceSectionPa
     <article className="space-y-10">
       {/* Breadcrumb & Page Header */}
       <header className="max-w-3xl space-y-4">
-        <nav aria-label="Breadcrumb" className="no-print text-sm text-[#475569] dark:text-slate-400">
-          <button
-            type="button"
-            onClick={() => onNavigate('home')}
-            className="text-[#2A6F68] dark:text-teal-300 hover:text-[#1F554F] dark:hover:text-teal-200 underline underline-offset-4 cursor-pointer font-medium"
-          >
-            Home
-          </button>
-          <span aria-hidden="true" className="mx-2">/</span>
-          <span className="font-medium text-[#1E3A4C] dark:text-slate-200">{section.title}</span>
-        </nav>
-
         <div className="flex flex-wrap items-center justify-between gap-3">
-          <p className="text-sm font-medium text-[#475569] dark:text-slate-400">
-            <span>UK Guidance</span>
-            <span aria-hidden="true" className="mx-2">·</span>
-            <span>Last verified {section.lastVerified}</span>
-          </p>
+          <nav aria-label="Breadcrumb" className="no-print text-sm text-[#475569] dark:text-slate-400">
+            <button
+              type="button"
+              onClick={() => onNavigate('home')}
+              className="text-[#2A6F68] dark:text-teal-300 hover:text-[#1F554F] dark:hover:text-teal-200 underline underline-offset-4 cursor-pointer font-medium"
+            >
+              Home
+            </button>
+            <span aria-hidden="true" className="mx-2">/</span>
+            <span className="font-medium text-[#1E3A4C] dark:text-slate-200">{section.title}</span>
+          </nav>
 
           <button
             type="button"
