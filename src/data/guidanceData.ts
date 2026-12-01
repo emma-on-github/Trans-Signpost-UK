@@ -80,9 +80,9 @@ export const SITE_META = {
   tagline: 'Clear, factual guidance for trans people in the UK',
   maintainer: 'Emma Hicks',
   lastVerified: 'November 2026',
-  heroImage: '/src/assets/images/trans_signpost_positive_hero_1796044849925.jpg',
+  heroImage: '/assets/aistudio/image_dd10f2f5_3112152e.jpg',
   heroImageAlt:
-    'A sunlit British botanical garden path bordered by colourful wildflowers leading toward a glasshouse under bright golden morning light and clear sky',
+    'Trans Signpost UK pathway graphic showing blue and pink routes for England, Scotland, Wales, and Northern Ireland converging into a forward arrow',
 };
 
 export const CRISIS_HELPLINES: CrisisHelpline[] = [

@@ -162,17 +162,17 @@ export function HomePage({ onNavigate }: HomePageProps) {
           </div>
 
           <div className="lg:col-span-5">
-            <div className="h-64 sm:h-80 lg:h-full min-h-[280px] w-full overflow-hidden rounded-xl border border-[#E2E8F0] dark:border-slate-800 bg-white dark:bg-slate-900">
+            <div className="h-64 sm:h-80 lg:h-full min-h-[280px] w-full overflow-hidden rounded-xl border border-[#E2E8F0] dark:border-slate-700 bg-white flex items-center justify-center p-3">
               {!imageFailed ? (
                 <img
                   src={SITE_META.heroImage}
                   alt={SITE_META.heroImageAlt}
                   referrerPolicy="no-referrer"
                   onError={() => setImageFailed(true)}
-                  className="h-full w-full object-cover"
+                  className="h-full w-full object-contain"
                 />
               ) : (
-                <div className="flex h-full w-full flex-col items-center justify-center gap-3 bg-gradient-to-br from-[#F0F7F4] via-[#F8FAFC] to-white dark:from-slate-900 dark:via-slate-800 dark:to-slate-900 p-6 text-center">
+                <div className="flex h-full w-full flex-col items-center justify-center gap-3 bg-gradient-to-br from-[#F0F7F4] via-[#F8FAFC] to-white dark:from-slate-900 dark:via-slate-800 dark:to-slate-900 p-6 text-center rounded-lg">
                   <BookOpen className="h-10 w-10 text-[#2A6F68] dark:text-teal-300" aria-hidden="true" />
                   <p className="font-display text-xl font-medium text-[#1E3A4C] dark:text-slate-200">
                     {SITE_META.name}
