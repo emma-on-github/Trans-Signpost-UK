@@ -128,7 +128,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
     <div className="space-y-12 sm:space-y-16">
       {/* Hero Split */}
       <section aria-labelledby="home-hero-heading" className="pt-2 sm:pt-4">
-        <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-stretch">
+        <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-center">
           <div className="lg:col-span-7 flex flex-col justify-center space-y-5 py-2">
             <h1
               id="home-hero-heading"
@@ -162,17 +162,17 @@ export function HomePage({ onNavigate }: HomePageProps) {
           </div>
 
           <div className="lg:col-span-5">
-            <div className="h-64 sm:h-80 lg:h-full min-h-[280px] w-full overflow-hidden rounded-xl border border-[#E2E8F0] dark:border-slate-700 bg-white flex items-center justify-center p-3">
+            <div className="mx-auto max-w-md lg:max-w-none w-full overflow-hidden rounded-xl border border-[#E2E8F0] dark:border-slate-700 bg-white">
               {!imageFailed ? (
                 <img
                   src={SITE_META.heroImage}
                   alt={SITE_META.heroImageAlt}
                   referrerPolicy="no-referrer"
                   onError={() => setImageFailed(true)}
-                  className="h-full w-full object-contain"
+                  className="w-full h-auto block"
                 />
               ) : (
-                <div className="flex h-full w-full flex-col items-center justify-center gap-3 bg-gradient-to-br from-[#F0F7F4] via-[#F8FAFC] to-white dark:from-slate-900 dark:via-slate-800 dark:to-slate-900 p-6 text-center rounded-lg">
+                <div className="flex min-h-[240px] w-full flex-col items-center justify-center gap-3 bg-gradient-to-br from-[#F0F7F4] via-[#F8FAFC] to-white dark:from-slate-900 dark:via-slate-800 dark:to-slate-900 p-6 text-center">
                   <BookOpen className="h-10 w-10 text-[#2A6F68] dark:text-teal-300" aria-hidden="true" />
                   <p className="font-display text-xl font-medium text-[#1E3A4C] dark:text-slate-200">
                     {SITE_META.name}

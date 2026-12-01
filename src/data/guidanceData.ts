@@ -80,9 +80,9 @@ export const SITE_META = {
   tagline: 'Clear, factual guidance for trans people in the UK',
   maintainer: 'Emma Hicks',
   lastVerified: 'November 2026',
-  heroImage: '/assets/aistudio/image_dd10f2f5_3112152e.jpg',
+  heroImage: '/assets/aistudio/Trans_Signpost_UK_Wayfinding_40332b0d.png',
   heroImageAlt:
-    'Trans Signpost UK pathway graphic showing blue and pink routes for England, Scotland, Wales, and Northern Ireland converging into a forward arrow',
+    'Trans Signpost UK illustration featuring a directional signpost pointing to UK Law, NHS Pathways, GOV.UK, and Charities alongside the tagline Clear, factual guidance for trans people in the UK',
 };
 
 export const CRISIS_HELPLINES: CrisisHelpline[] = [
