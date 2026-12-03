@@ -79,7 +79,7 @@ export const SITE_META = {
   name: 'Trans Signpost UK',
   tagline: 'Clear, factual guidance for trans people in the UK',
   maintainer: 'Emma Hicks',
-  lastVerified: 'November 2026',
+  lastVerified: 'December 2026',
   heroImage: '/assets/aistudio/Trans_Signpost_UK_Wayfinding_40332b0d.png',
   heroImageAlt:
     'Trans Signpost UK illustration featuring a directional signpost pointing to UK Law, NHS Pathways, GOV.UK, and Charities alongside the tagline Clear, factual guidance for trans people in the UK',
@@ -473,27 +473,32 @@ export const GUIDANCE_SECTIONS: Record<
     shortDescription: 'Evidence-based facts countering common UK misconceptions',
     intro:
       'Public discussion about trans people in the UK often mixes up different laws, clinical guidelines, and everyday rules. Below are common misconceptions set side by side with verified facts from UK legislation, GOV.UK, EHRC, and NHS guidance.',
-    lastVerified: 'November 2026',
+    lastVerified: 'December 2026',
     inBrief: [
       'You do not need a Gender Recognition Certificate (GRC) to change your name, passport, driving licence, or NHS details.',
       'Under Section 7 of the Equality Act 2010 (Great Britain), protections against discrimination and harassment still apply without medical treatment.',
       'In England and Wales, both free unenrolled deed polls and statutory declarations are legally accepted without court enrolment.',
     ],
     recentDevelopments: {
-      title: 'Recent UK Developments: Legal & Public Guidance Clarity',
-      date: 'Updated November 2026',
+      title: 'Recent UK Developments: Draft Conversion Practices Bill & Statutory Guidance Clarity',
+      date: 'Updated December 2026',
       summary:
-        'Following the April 2025 UK Supreme Court ruling and the EHRC’s updated statutory Code of Practice (in force August 2026), several widespread misconceptions have circulated online.',
+        'Active UK parliamentary scrutiny in November–December 2026 and the EHRC’s statutory Code of Practice (in force since August 2026) have prompted widespread online commentary; checking official sources separates confirmed law from draft proposals.',
       points: [
-        'Protection against direct discrimination, indirect discrimination, harassment, and victimisation on grounds of gender reassignment remains in force across Great Britain.',
-        'Everyday identity documents—including UK passports, driving licences, bank accounts, and NHS patient records—still do not require a Gender Recognition Certificate to update.',
-        'Adult NHS referrals in England now route centrally through the NHS Gender National Referral Support Service (GNRSS); existing waiting-list dates are preserved.',
+        'Draft Conversion Practices Bill (England & Wales): A Joint Parliamentary Committee heard legal and stakeholder evidence through late November 2026 (including King’s Counsel evidence on 30 November) and is due to report by 22 January 2027. It remains a draft bill under scrutiny, not enacted law.',
+        'Equality Act 2010 protections: Statutory protection against direct discrimination, indirect discrimination, harassment, and victimisation on grounds of gender reassignment remains in force across Great Britain.',
+        'Everyday ID & NHS records: Updating UK passports, driving licences, bank accounts, and NHS patient records still does not require a Gender Recognition Certificate.',
       ],
       links: [
         {
           label: 'EHRC: Equality Act 2010 Rights & Code of Practice',
           url: 'https://www.equalityhumanrights.com/equality/equality-act-2010',
           source: 'EHRC',
+        },
+        {
+          label: 'UK Parliament: Committees & Pre-Legislative Scrutiny',
+          url: 'https://committees.parliament.uk/',
+          source: 'UK Parliament',
         },
         {
           label: 'Citizens Advice: Gender Reassignment Discrimination',
@@ -526,24 +531,29 @@ export const GUIDANCE_SECTIONS: Record<
       'NHS Gender Identity Clinics, GNRSS referrals, GP shared care, HRT prepayment, and private pathways',
     intro:
       'Trans healthcare in the UK is organised separately across NHS England, NHS Scotland, NHS Wales, and Health and Social Care (HSC) Northern Ireland. Knowing how referrals, prescriptions, and blood monitoring work helps you navigate your care calmly.',
-    lastVerified: 'November 2026',
+    lastVerified: 'December 2026',
     inBrief: [
       'In England, new adult referrals go through the NHS Gender National Referral Support Service (GNRSS) into a single national waiting list.',
       'Adults in England do not need local ICB funding pre-approval or a psychiatric sign-off before a GP referral is submitted.',
       'The NHS HRT Prepayment Certificate (£19.80 for 12 months in England) covers eligible oestrogen items; testosterone requires a standard PPC if you pay for prescriptions.',
     ],
     recentDevelopments: {
-      title: 'Recent UK Developments: GNRSS National Referrals, CYP Hubs & HRT PPC',
-      date: 'Updated November 2026',
+      title: 'Recent UK Developments: GNRSS National Waiting List, PATHWAYS Trial & HRT PPC',
+      date: 'Updated December 2026',
       summary:
-        'NHS adult referral pathways in England have moved toward a centralised national waiting list while regional services continue operating.',
+        'From November 2026, NHS England moved adult gender referrals onto a centralised national waiting list while under-18 restrictions and specialist research safeguards continue.',
       points: [
-        'NHS England Gender National Referral Support Service (GNRSS): New adult referrals in England are now routed via GNRSS into a single national waiting list to reduce duplicate referrals and improve oversight; patients already on clinic lists keep their original referral date.',
-        'Regional NHS services in England (such as TransPlus, Indigo, CMAGIC, East of England, and Sussex) continue operating alongside legacy Gender Dysphoria Clinics, though average multi-year waits (often 3–5+ years) remain long.',
-        'Children and Young People’s (CYP) Gender Services in England operate through regional NHS specialist hubs following the Cass Review, accepting referrals via NHS paediatric or CAMHS teams rather than direct GP referral; routine NHS prescribing of GnRH puberty blockers for under-18s remains restricted outside clinical trials.',
-        'Prescription costs in England: An NHS HRT PPC costs £19.80 for 12 months and covers unlimited eligible oestrogen prescriptions (saving money if you pay for 3 or more items a year at £9.90 each). Testosterone preparations are not on the HRT PPC list and require a standard 3-month or 12-month PPC.',
+        'NHS England GNRSS national waiting list (November 2026): New adult referrals in England must now go via the Gender National Referral Support Service (GNRSS) into a single national waiting list rather than directly to individual clinics; existing patients did not need to re-apply and kept their original referral dates.',
+        'Regional NHS hubs & waiting times: Specialist services in England (such as TransPlus, Indigo, CMAGIC, East of England, and Sussex) continue operating alongside legacy clinics, though multi-year waits remain high.',
+        'Under-18 pathways & PATHWAYS trial: Routine NHS prescribing of GnRH puberty blockers for under-18s remains prohibited following the Cass Review (with bans also covering private/EEA prescriptions). Following MHRA protocol reviews and High Court clearance, NHS access to puberty blockers for minors remains restricted exclusively to the formal PATHWAYS research trial via regional CYP hubs.',
+        'Prescription costs in England: An NHS HRT PPC costs £19.80 for 12 months and covers unlimited eligible oestrogen prescriptions (saving money on 3+ items per year at £9.90 each). Testosterone preparations remain excluded and require a standard 3-month or 12-month PPC.',
       ],
       links: [
+        {
+          label: 'NHS England: Gender National Referral Support Service (GNRSS)',
+          url: 'https://www.genderreferralservice.nhs.uk/',
+          source: 'NHS England GNRSS',
+        },
         {
           label: 'NHS: Gender Dysphoria & Finding a Clinic',
           url: 'https://www.nhs.uk/conditions/gender-dysphoria/',
@@ -668,28 +678,33 @@ export const GUIDANCE_SECTIONS: Record<
       'Equality Act 2010 protections, the August 2026 EHRC Code of Practice, GRCs, workplace rights, and UK nation differences',
     intro:
       'UK equality and privacy laws give trans people enforceable protections at work, in education, in housing, and when using services. Understanding recent court rulings alongside ongoing statutory protections helps you know where you stand.',
-    lastVerified: 'November 2026',
+    lastVerified: 'December 2026',
     inBrief: [
       'Trans people in Great Britain remain strongly protected against discrimination and harassment under the gender reassignment characteristic in the Equality Act 2010.',
-      'Following the April 2025 Supreme Court ruling, the EHRC’s updated Code of Practice (in force August 2026) sets out rules on biological sex and single-sex exemptions.',
+      'Following the April 2025 Supreme Court ruling, the EHRC’s updated Code of Practice (in force since 5 August 2026) sets out rules on biological sex and single-sex exemptions.',
       'A Gender Recognition Certificate updates birth, marriage, and death records and triggers Section 22 privacy protections, but is not needed for everyday ID.',
     ],
     recentDevelopments: {
-      title: 'Recent UK Developments: Supreme Court Ruling & August 2026 EHRC Code of Practice',
-      date: 'Updated November 2026',
+      title: 'Recent UK Developments: Parliamentary Scrutiny of EHRC Code & Draft Conversion Bill',
+      date: 'Updated December 2026',
       summary:
-        'Significant statutory clarity took effect across Great Britain between April 2025 and August 2026.',
+        'Following the August 2026 commencement of the revised EHRC Code of Practice, both the UK and Scottish Parliaments conducted formal scrutiny through November–December 2026.',
       points: [
-        'UK Supreme Court Judgment (April 2025): In For Women Scotland Ltd v The Scottish Ministers, the Court unanimously ruled that "sex", "man", and "woman" in the Equality Act 2010 refer to biological sex rather than a gender acquired through a GRC.',
-        'EHRC Statutory Code of Practice (in force August 2026): Laid before Parliament in May 2026, the updated Code of Practice for Services, Public Functions and Associations sets out how providers can lawfully operate single-sex or separate-sex spaces where it is a proportionate means of achieving a legitimate aim.',
-        'Ongoing protections: Both the Supreme Court and the EHRC confirmed that trans people continue to hold full protection from direct discrimination, indirect discrimination, harassment, and victimisation under the gender reassignment characteristic (Section 7 Equality Act 2010).',
-        'Privacy rights: Section 22 of the Gender Recognition Act 2004 and UK GDPR special-category data rules continue to make unauthorised official disclosure of a person’s trans history or GRC status unlawful.',
+        'EHRC Statutory Code of Practice (in force since 5 August 2026): Replaced the 2011 Services Code across Great Britain, setting out how providers apply biological sex definitions from the April 2025 Supreme Court ruling alongside proportionate single-sex or separate-sex exemptions.',
+        'Scottish Parliament inquiry (November 2026): The Equalities, Human Rights and Civil Justice Committee held oral evidence sessions on 12, 19, and 26 November 2026 with Police Scotland, NHS Scotland, equality groups, and the Equalities Minister examining how public services are implementing the Code.',
+        'Draft Conversion Practices Bill scrutiny (November–December 2026): The UK Joint Parliamentary Committee took legal evidence through late November 2026 ahead of its reporting deadline of 22 January 2027.',
+        'Ongoing statutory protections: Both Section 7 of the Equality Act 2010 (gender reassignment discrimination and harassment) and Section 22 of the Gender Recognition Act 2004 (privacy of official records) remain legally enforceable.',
       ],
       links: [
         {
           label: 'EHRC: Equality Act 2010 & Statutory Codes',
           url: 'https://www.equalityhumanrights.com/equality/equality-act-2010',
           source: 'EHRC',
+        },
+        {
+          label: 'Scottish Parliament: Committees Directory',
+          url: 'https://www.parliament.scot/chamber-and-committees/committees',
+          source: 'Scottish Parliament',
         },
         {
           label: 'ACAS: Supporting trans people at work',
@@ -812,21 +827,21 @@ export const GUIDANCE_SECTIONS: Record<
       'Unenrolled deed polls and statutory declarations in England, Wales, Scotland, and NI, plus updating official UK records',
     intro:
       'Changing your name in the UK is straightforward. Below is how the legal options work across all four nations—including both unenrolled deed polls and statutory declarations in England and Wales—and the best order for updating official records.',
-    lastVerified: 'November 2026',
+    lastVerified: 'December 2026',
     inBrief: [
       'In England and Wales, you can legally change your name using either a free private unenrolled deed poll OR a statutory declaration signed before a solicitor or magistrate.',
       'Enrolling a deed poll at court (£50.32) publishes your old name, new name, and home address in The London Gazette—so most people avoid enrolment for privacy.',
       'Updating your driving licence or passport first makes updating banks, HMRC, and your GP record much smoother.',
     ],
     recentDevelopments: {
-      title: 'Recent UK Developments: Passport, Deed Poll & NHS Record Guidance',
-      date: 'Updated November 2026',
+      title: 'Recent UK Developments: Passport, Deed Poll, Statutory Declaration & NHS Record Guidance',
+      date: 'Updated December 2026',
       summary:
-        'Official UK identity procedures remain accessible without needing a Gender Recognition Certificate.',
+        'Official GOV.UK, HM Passport Office, and NHS England Primary Care Support England (PCSE) procedures confirm identity updates remain accessible without a GRC.',
       points: [
-        'HM Passport Office accepts either an original unenrolled deed poll or a statutory declaration (alongside proof you are using the new name, such as a bank statement or utility bill). For updating an M/F passport gender marker, you need either a doctor/consultant letter confirming the change is likely to be permanent, or a GRC.',
-        'Primary Care Support England (PCSE) guidance confirms GP practices should process name and gender marker updates by issuing a new NHS number and transferring medical history with previous identity details redacted.',
-        'Court enrolment at the Royal Courts of Justice in England & Wales costs £50.32 and remains strictly optional—both unenrolled deed polls and statutory declarations are fully accepted by UK institutions.',
+        'HM Passport Office: Accepts either an original unenrolled deed poll or a statutory declaration alongside proof you are using your new name (such as a bank statement or utility bill). Updating an M/F passport gender marker requires either a doctor/consultant letter confirming permanence or a GRC.',
+        'NHS England & PCSE adult registration updates: GP practices update patient names on request and can process adult gender-marker updates via PCSE—commonly issuing a new NHS number and redacted record transfer so previous details stay private, while advising patients to review sex-specific screening invitations with their GP.',
+        'Private vs. court enrolment: Court enrolment at the Royal Courts of Justice (£50.32) remains strictly optional and publishes details in The London Gazette; bringing your own printed Statutory Declaration keeps solicitor charges to the low witnessing fee rather than £50–£150+ drafting fees.',
       ],
       links: [
         {
@@ -838,6 +853,11 @@ export const GUIDANCE_SECTIONS: Record<
           label: 'GOV.UK: Changing gender on your UK passport',
           url: 'https://www.gov.uk/changing-passport-information/gender',
           source: 'GOV.UK',
+        },
+        {
+          label: 'NHS PCSE: Adoption and gender reassignment registration processes',
+          url: 'https://pcse.england.nhs.uk/services/patient-registrations/adoption-and-gender-reassignment-processes',
+          source: 'PCSE / NHS England',
         },
       ],
     },
@@ -937,27 +957,37 @@ export const GUIDANCE_SECTIONS: Record<
       'Vetted UK charities, helplines, advocacy groups, and regional support across England, Scotland, Wales, and Northern Ireland',
     intro:
       'You do not have to navigate healthcare, paperwork, or life transitions alone. Below is a vetted directory of established UK charities, confidential helplines, legal advice services, and regional community groups across all four nations.',
-    lastVerified: 'November 2026',
+    lastVerified: 'December 2026',
     inBrief: [
       'For urgent crisis support 24/7, call 999, NHS 111, or Samaritans (116 123).',
       'Switchboard LGBT+ (0800 0119 100) is open daily 10am–10pm; MindLine Trans+ (0300 330 5468) is open Mon & Fri 8pm–midnight.',
       'Regional charities exist across England, Scotland, Wales, and Northern Ireland for local peer groups and advocacy.',
     ],
     recentDevelopments: {
-      title: 'Recent UK Developments: Community Navigation & Helpline Access',
-      date: 'Updated November 2026',
+      title: 'Recent UK Developments: Charity Research, Milestones & Helpline Access',
+      date: 'Updated December 2026',
       summary:
-        'Community-led organisations continue providing peer support alongside NHS waiting list navigation.',
+        'Established UK charities published major community findings and marked milestone anniversaries through November–December 2026 while keeping support lines open.',
       points: [
-        'Switchboard LGBT+ operates on freephone 0800 0119 100 daily from 10am to 10pm, alongside webchat and email support.',
-        'Regional peer-navigation programmes connected to NHS gender services—including LGBT Foundation (North West), Umbrella Cymru (Wales), and Spectra (London)—offer free non-clinical wellbeing and paperwork guidance while waiting for clinical appointments.',
-        'For urgent mental health help outside charity helpline hours, NHS 111 (option 2 in England/Wales) and Samaritans (116 123) operate 24/7.',
+        'Stonewall "LGBTQ+ Life in the UK: 2026" report: Released in late autumn 2026 (surveying around 3,500 respondents), highlighting that while 48% felt general social acceptance had risen over the past decade, 80% of trans+ respondents felt pessimistic about future equality and 45% reported experiencing harassment or intimidation in the past year.',
+        'Mermaids 30th anniversary & youth/family helplines: Marked 30 years since its founding through Trans Awareness Week (November 2026), continuing scheduled helpline/webchat hours alongside 24/7 crisis text support via Shout (text SHOUT to 85258).',
+        'Switchboard & peer-navigation support: Switchboard LGBT+ operates on freephone 0800 0119 100 daily (10am–10pm), Brighton & Hove LGBT Switchboard marked its 50th anniversary in late November 2026, and regional peer-navigation teams (such as LGBT Foundation, Umbrella Cymru, and Spectra) continue helping patients on NHS waiting lists.',
       ],
       links: [
         {
           label: 'Switchboard LGBT+ National Helpline',
           url: 'https://switchboard.lgbt/',
           source: 'Switchboard LGBT+',
+        },
+        {
+          label: 'Stonewall: LGBTQ+ Life in the UK Research',
+          url: 'https://www.stonewall.org.uk/',
+          source: 'Stonewall',
+        },
+        {
+          label: 'Mermaids UK: Support & Helpline',
+          url: 'https://mermaidsuk.org.uk/',
+          source: 'Mermaids',
         },
         {
           label: 'NHS: Mental health services',
