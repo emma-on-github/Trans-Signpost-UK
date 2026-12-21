@@ -42,6 +42,9 @@ export function Footer({ onNavigate }: FooterProps) {
             <p className="text-xs sm:text-sm font-medium text-[#475569] dark:text-slate-400">
               Last verified: {SITE_META.lastVerified}
             </p>
+            <p className="text-xs text-[#475569] dark:text-slate-400">
+              Created using Google AI Studio.
+            </p>
           </div>
 
           <nav aria-label="Footer navigation">

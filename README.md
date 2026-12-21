@@ -116,3 +116,5 @@ Because Trans Signpost UK is a pure static Vite application, it deploys to Verce
 The information on Trans Signpost UK is provided for general signposting and informational purposes only and does not constitute legal, medical, financial, or professional advice. Users should always verify time-sensitive legal or NHS processes directly with official sources (such as GOV.UK, NHS, EHRC, Citizens Advice, or ACAS) or seek qualified professional advice.
 
 Portions of the plain-English explanations, summaries, and sample template text were generated or structured with the assistance of AI tools and reviewed against official UK sources. This project is independent and not affiliated with the NHS, any UK government department, or any external organisation with a similar name.
+
+*This site was created using Google AI Studio.*
